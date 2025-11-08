@@ -1,0 +1,1 @@
+To activate the env = crop\Scripts\activate
